@@ -10,11 +10,6 @@ A minimalist, dark-mode mobile-first trekking planner for trails across **Karnat
 - **5-Step Journey Planner:** Plan trips with Private Transport (fuel + toll estimates) or Public Transport (**Bus**, **Train**, and **Flight** from Bengaluru and regional hubs), official operator booking links, homestay options, and full back navigation.
 - **My Plans & My Activity:** Auto-generated day-by-day itineraries, per-person cost breakdowns, packing checklists, trek completion tracking, and optional **Supabase** cloud sync.
 
-## Deploy on GitHub Pages
-1. Create a new GitHub repository named `TheSummit`.
-2. Unzip and push all files inside the `TheSummit/` folder (`index.html`, `assets/`, `manifest.json`, `.nojekyll`, `supabase/`, `README.md`, `LICENSE`) to the `main` branch.
-3. Open **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
-4. Your site will be live at `https://<your-username>.github.io/TheSummit/`.
 
 ## Optional: Supabase Cloud Sync
 1. Create a free project on [Supabase](https://supabase.com/).
